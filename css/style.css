@@ -1684,3 +1684,14 @@ video {
   .medic-bars { height:48px; gap:5px; }
   .medic-mobile-preview { gap:6px; padding:12px 5px 7px; }
 }
+
+
+/* Identidad visual de Linkea en el portfolio */
+.linkea-visual {
+    --project-accent: #b98a42;
+    --visual-bg: linear-gradient(145deg, #171216 0%, #28151f 58%, #151216 100%);
+    --visual-text: #f7f1e9;
+}
+.project-linkea .project-tag { color: #c9a15d; }
+.project-linkea .project-visit { color: #f2d8a3; border-color: #b98a42; }
+.project-linkea .project-visit:hover { background: rgba(185, 138, 66, .2); }
